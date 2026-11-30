@@ -30,7 +30,7 @@ Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
 | pka_value | float | high | Predicted pKa value of the compound |
-| pka_stddev | float |  | Standard deviation of the predicted pKa value |
+| pka_stddev | float | high | Standard deviation of the predicted pKa value |
 
 
 ### Source and Deployment
